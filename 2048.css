@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+#box {
+    width: 500px;
+    height: 500px;
+    background-color: #bbada0;
+    border: 5px solid #766b62;
+    border-radius: 10px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tile {
+    width: 90px;
+    height: 90px;
+    border: 5px solid #a8988a;
+    border-radius: 5px;
+   
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.x2{
+    background-color: #eee4da;
+    color: #493e33;
+}
+
+.x4 {
+    background-color: #ece0ca;
+    color: #493e33;
+}
+
+.x8 {
+    background-color: #80491c;
+    color: #ffffff;
+}
+
+.x16 {
+    background-color: #f4b17a;
+    color: #493e33;
+}
+
+.x32 {
+    background-color: #f4b17a;
+    color: #493e33;
+}
+
+.x64 {
+    background-color: #964f15;
+    color: #493e33;
+}
+
+.x128 {
+    background-color: #4f2c0f;
+    color: #493e33;
+}
+
+.x256 {
+    background-color: #f4b17a;
+    color: #493e33;
+}
+
+.x512 {
+    background-color: #7f0909;
+    color: #493e33;
+}
+
+.x1024 {
+    background-color: #190684;
+    color: #493e33;
+}
+
+.x2048 {
+    background-color: #306d2e;
+    color: #493e33;
+}
+
+.x4096 {
+    background-color: #fc0000;
+    color: #493e33;
+}
+
+.x8192 {
+    background-color: #000000;
+    color: #493e33;
+}
+
